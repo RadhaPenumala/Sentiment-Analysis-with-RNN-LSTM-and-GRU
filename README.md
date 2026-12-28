@@ -9,8 +9,8 @@ sentiment_sentences.csv: 3,000 review sentences from Amazon, IMDb and Yelp. labe
 
 **Part A: Sentiment Analysis**
 
-1.Clean the text, tokenise, build the vocabulary from training data only, and pad the sequences. Use an 80:20 stratified split.
+1. Clean the text, tokenise, build the vocabulary from training data only, and pad the sequences. Use an 80:20 stratified split.
 
-2.Train a simple RNN, an LSTM and a GRU, each with an embedding layer. 
+2. Train a simple RNN, an LSTM and a GRU, each with an embedding layer. 
 
-3.Compare accuracy, F1 and training time. Test five sentences of your own, including one with negation such as “not good”. 
+3. Compare accuracy, F1 and training time. Test five sentences of your own, including one with negation such as “not good”. 
